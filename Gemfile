@@ -22,7 +22,7 @@ group :development do
 
   gem 'mdl', '~> 0.11.0'
 
-  gem 'mocha', '>= 2.7', '< 4'
+  gem 'mocha', '>= 2.7', '< 5'
 
   gem 'rake'
   gem 'rspec', '~> 3.1'
